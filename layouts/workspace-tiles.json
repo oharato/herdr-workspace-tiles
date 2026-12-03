@@ -1,0 +1,26 @@
+{
+  "id": "root",
+  "type": "column",
+  "titlebar": "none",
+  "traffic_lights": [12, 16],
+  "background": "canvas",
+  "resizable": false,
+  "children": [
+    {
+      "id": "tiles-main",
+      "type": "block",
+      "size": { "weight": 1 },
+      "content": {
+        "mod": "workspace-tiles"
+      }
+    },
+    {
+      "id": "status",
+      "type": "block",
+      "size": { "px": 28 },
+      "content": {
+        "mod": "workspace-status"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Switch to Workspace Tiles layout",
+      "command": "layout.switch",
+      "args": { "name": "workspace-tiles" },
+      "group": "Layout",
+      "words": "tiles overview agents workspaces grid"
+    },
+    {
+      "title": "Switch to Standard (Herdr) layout",
+      "command": "layout.switch",
+      "args": { "name": "main-with-tiles" },
+      "group": "Layout",
+      "words": "default standard main herdr"
+    }
+  ]
+}
